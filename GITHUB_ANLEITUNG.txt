@@ -1,0 +1,30 @@
+MISSION MALLE 2026 – GITHUB PAGES
+
+1. Öffne github.com und melde dich an.
+2. Klicke oben rechts auf das Pluszeichen und dann auf "New repository".
+3. Repository-Name: mission-malle-2026
+4. Wähle "Public".
+5. Klicke auf "Create repository".
+6. Öffne die ZIP-Datei auf deinem Gerät und entpacke sie.
+7. Klicke im neuen GitHub-Repository auf:
+   Add file > Upload files
+8. Lade diese Dateien einzeln hoch:
+   - index.html
+   - .nojekyll
+   - README.txt (optional)
+9. Klicke unten auf "Commit changes".
+10. Öffne:
+    Settings > Pages
+11. Unter "Build and deployment":
+    - Source: Deploy from a branch
+    - Branch: main
+    - Folder: /(root)
+12. Klicke auf "Save".
+
+Dein Link hat anschließend normalerweise dieses Format:
+https://DEIN-GITHUB-NAME.github.io/mission-malle-2026/
+
+WICHTIG:
+- "DEIN-GITHUB-NAME" durch deinen tatsächlichen GitHub-Benutzernamen ersetzen.
+- Das Repository muss im kostenlosen GitHub-Tarif öffentlich sein.
+- index.html muss direkt im Hauptordner liegen, nicht in einem Unterordner.
